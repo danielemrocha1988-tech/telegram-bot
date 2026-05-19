@@ -1,0 +1,29 @@
+services:
+  - type: worker
+    name: andre-store-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python andre_store_bot.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: ASAAS_KEY
+        sync: false
+      - key: MP_TOKEN
+        sync: false
+      - key: PAGBANK_TOKEN
+        sync: false
+      - key: EFIBANK_CLIENT_ID
+        sync: false
+      - key: EFIBANK_CLIENT_SECRET
+        sync: false
+      - key: SUITPAY_EMAIL
+        sync: false
+      - key: SUITPAY_TOKEN
+        sync: false
+      - key: PRIMEPAG_TOKEN
+        sync: false
+      - key: PUSHINPAY_TOKEN
+        sync: false
